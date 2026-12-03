@@ -6,7 +6,7 @@
 Summary:	SSH-askpass for KDE
 Name:		ksshaskpass
 Version:	6.8.4
-Release:	%{?git:0.%{git}.}1
+Release:	%{?git:0.%{git}.}2
 License:	GPLv2+
 Group:		Networking/Remote access
 %if 0%{?git:1}
@@ -14,7 +14,7 @@ Source0:	https://invent.kde.org/plasma/ksshaskpass/-/archive/%{gitbranch}/ksshas
 %else
 Source0:	http://download.kde.org/%{stable}/plasma/%(echo %{version} |cut -d. -f1-3)/ksshaskpass-%{version}.tar.xz
 %endif
-Url:		https://www.kde-apps.org/content/show.php?content=50971
+Url:		https://kde.org/
 # (tpg) https://issues.openmandriva.org/show_bug.cgi?id=1459
 Source1:	ssh-askpass-gnome.png
 BuildRequires:	cmake(KF6I18n)
